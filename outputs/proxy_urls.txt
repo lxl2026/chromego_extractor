@@ -10,7 +10,8 @@ hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::13:22000/?sni=www.microsoft.com&i
 hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::14:22000/?sni=www.microsoft.com&insecure=1#🇫🇷 FR-hysteria2 | 10-1
 hysteria://38.6.222.131:11008/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=11 Mbps&downmbps=55 Mbps&alpn=h3&obfs=#🇺🇸 US-hysteria | 11-1
 hysteria://38.6.222.132:11008/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=11 Mbps&downmbps=55 Mbps&alpn=h3&obfs=#🇺🇸 US-hysteria | 12-1
-hysteria2://dongtaiwang.com@198.247.124.187:23456/?sni=www.bing.com&insecure=1#🇺🇸 US-hysteria2 | 13-1
+hysteria2://alvin9999.com@quick.634570.xyz:34567/?sni=quick.634570.xyz&insecure=0#🇭🇰 HK-hysteria2 | 13-1
+hysteria2://dongtaiwang.com@198.247.124.187:23456/?sni=www.bing.com&insecure=1#🇺🇸 US-hysteria2 | 14-1
 hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::15:22000/?sni=www.microsoft.com&insecure=1#🇫🇷 FR-hysteria2 | 19-1
 hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::16:22000/?sni=www.microsoft.com&insecure=1#🇫🇷 FR-hysteria2 | 20-1
 hysteria://137.175.82.41:20022/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=80&downmbps=100&alpn=h3&obfs=#🇺🇸 US-Hysteria | 2-0

@@ -144,7 +144,19 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇺🇸 US-hysteria2 | 13-1
+- name: 🇭🇰 HK-hysteria2 | 13-1
+  type: hysteria2
+  server: quick.634570.xyz
+  port: 34567
+  password: alvin9999.com
+  sni: quick.634570.xyz
+  skip-cert-verify: false
+  up: 10 Mbps
+  down: 10 Mbps
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 US-hysteria2 | 14-1
   type: hysteria2
   server: 198.247.124.187
   port: 23456
@@ -365,7 +377,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -401,7 +414,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -436,7 +450,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -471,7 +486,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -506,7 +522,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -541,7 +558,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -576,7 +594,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -611,7 +630,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -646,7 +666,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -681,7 +702,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -716,7 +738,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -751,7 +774,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -795,7 +819,8 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-hysteria2 | 13-1
+  - 🇭🇰 HK-hysteria2 | 13-1
+  - 🇺🇸 US-hysteria2 | 14-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
