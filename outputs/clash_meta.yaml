@@ -144,22 +144,18 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇺🇸 US-tuic | 13-1
-  type: tuic
-  server: quick2.634570.xyz
-  port: 33556
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  password: alvin9999.com
-  sni: quick2.634570.xyz
+- name: 🇺🇸 US-hysteria | 13-1
+  type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  auth-str: dongtaiwang.com
+  up: 100 Mbps
+  down: 100 Mbps
+  sni: www.bing.com
+  skip-cert-verify: true
   alpn:
   - h3
-  disable-sni: false
-  reduce-rtt: false
-  udp-relay-mode: native
-  congestion-controller: bbr
-  skip-cert-verify: false
-  ip-version: ipv4
-  udp: true
+  protocol: udp
 - name: 🇫🇷 FR-hysteria2 | 19-1
   type: hysteria2
   server: 2001:bc8:32d7:17b::15
@@ -369,7 +365,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -405,7 +401,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -440,7 +436,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -475,7 +471,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -510,7 +506,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -545,7 +541,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -580,7 +576,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -615,7 +611,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -650,7 +646,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -685,7 +681,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -720,7 +716,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -755,7 +751,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
@@ -799,7 +795,7 @@ proxy-groups:
   - 🇫🇷 FR-hysteria2 | 10-1
   - 🇺🇸 US-hysteria | 11-1
   - 🇺🇸 US-hysteria | 12-1
-  - 🇺🇸 US-tuic | 13-1
+  - 🇺🇸 US-hysteria | 13-1
   - 🇫🇷 FR-hysteria2 | 19-1
   - 🇫🇷 FR-hysteria2 | 20-1
   - 🇺🇸 US-Hysteria | 2-0
