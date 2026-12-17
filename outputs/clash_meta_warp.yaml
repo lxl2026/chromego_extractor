@@ -152,7 +152,7 @@ proxies:
   - h3
 - name: 🇺🇸 US-Hysteria | 3-0
   type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.42
   port: 25671
   auth-str: dongtaiwang.com
   up: 80
@@ -165,7 +165,7 @@ proxies:
   - h3
 - name: 🇺🇸 US-Hysteria | 4-0
   type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.43
   port: 25672
   auth-str: dongtaiwang.com
   up: 80
@@ -178,7 +178,7 @@ proxies:
   - h3
 - name: 🇺🇸 US-Hysteria | 5-0
   type: hysteria
-  server: 137.175.82.41
+  server: 137.175.82.44
   port: 25673
   auth-str: dongtaiwang.com
   up: 80
